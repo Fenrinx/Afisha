@@ -1,0 +1,1384 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><title>ПУЛЬС — концертная афиша</title><style>:root{color-scheme:dark;--bg:#111214;--surface:#191b1e;--line:#303338;--muted:#a9adb5;--accent:#d1ee70;--text:#f4f4f1}*{box-sizing:border-box}body{margin:0;position:relative;min-height:100vh;background:radial-gradient(circle at 14% 18%,rgba(209,238,112,.10),transparent 35%),radial-gradient(circle at 82% 12%,rgba(110,135,255,.08),transparent 32%),radial-gradient(circle at 50% 78%,rgba(209,238,112,.05),transparent 42%),linear-gradient(180deg,#131518 0%,#101215 45%,#0f1013 100%);background-color:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}body::before,body::after{content:'';position:fixed;inset:0;pointer-events:none}body::before{z-index:-2;background:linear-gradient(180deg,rgba(255,255,255,.03),transparent 22%),repeating-linear-gradient(90deg,transparent 0 119px,rgba(255,255,255,.025) 119px 120px),repeating-linear-gradient(0deg,transparent 0 119px,rgba(255,255,255,.02) 119px 120px);mask-image:linear-gradient(180deg,rgba(0,0,0,.75),rgba(0,0,0,.18) 60%,transparent)}body::after{z-index:-1;background:radial-gradient(circle at 18% 14%,rgba(209,238,112,.16),transparent 34%),radial-gradient(circle at 85% 22%,rgba(209,238,112,.08),transparent 28%),radial-gradient(circle at 68% 68%,rgba(110,135,255,.08),transparent 36%);filter:blur(32px);opacity:.95}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}button,input,select,textarea{font:inherit}button,.btn{cursor:pointer;background:var(--accent);color:#141810;border:1px solid transparent;border-radius:6px;padding:11px 17px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .18s,transform .18s}button:hover,.btn:hover{background:#e2fa9f;color:#141810}button:active{transform:translateY(1px)}button.secondary,.btn.secondary{background:#23262a;color:var(--text);border-color:#3a3e43}button.danger{background:#47292d;color:#ffbdc3;border-color:#694149}button:disabled{opacity:.42;cursor:not-allowed;transform:none}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}input,select,textarea{background:#202226;border:1px solid #3b3e44;color:var(--text);border-radius:6px;padding:11px 12px;width:100%;min-width:0}textarea{resize:vertical;min-height:90px}label{display:grid;gap:6px;color:#d4d7da;font-size:13px}header{position:sticky;top:0;z-index:10;background:#111214f5;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.nav{max-width:1320px;margin:auto;padding:17px 30px;display:flex;align-items:center;gap:25px;flex-wrap:wrap}.brand{font-size:29px;font-weight:900;letter-spacing:-2px;line-height:1}.brand span{color:var(--accent)}.nav a:not(.brand){font-size:14px}.spacer{flex:1}.mode{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:4px 8px;border-radius:4px}main{max-width:1320px;margin:auto;padding:28px 30px 70px;min-height:75vh}footer{border-top:1px solid var(--line);color:var(--muted)}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4.6vw,60px);letter-spacing:-.055em;line-height:1.04}h2{font-size:27px;letter-spacing:-.025em;line-height:1.2}h3{font-size:20px;letter-spacing:-.02em}p{color:var(--muted)}.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:750;color:var(--accent)}.muted,small{color:var(--muted);font-size:13px}.hero{position:relative;background:#212529;display:grid;grid-template-columns:1.15fr 1fr;min-height:320px;border:1px solid #363a3f;border-radius:9px;overflow:hidden;margin:12px 0 34px}.hero .copy{display:flex;flex-direction:column;justify-content:center;gap:18px;padding:38px;align-items:flex-start}.hero-art{background:#252a2d center/cover no-repeat;min-height:280px;display:flex;align-items:flex-end;position:relative;padding:26px}.hero-art:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#101214c9,transparent 65%)}.hero-art>div{z-index:1}.hero-art b{font-size:clamp(30px,5vw,58px);letter-spacing:-.06em;line-height:1}.sectionhead,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.sectionhead{margin:24px 0 16px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:10px;margin:12px 0 20px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:border-color .2s,transform .2s}.card:hover{border-color:#666d73;transform:translateY(-3px)}.poster{height:208px;position:relative;display:flex;align-items:flex-end;padding:19px;background:#282c30 center/cover no-repeat;overflow:hidden}.poster:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#0b0d12b9,transparent 75%)}.poster .artist{font-size:clamp(26px,3vw,42px);line-height:1.03;letter-spacing:-.06em;font-weight:850;position:relative}.poster .genre{position:absolute;top:14px;left:14px;background:#121417cb;padding:5px 9px;border-radius:4px;font-size:11px;z-index:1}.content{padding:18px;display:grid;gap:8px}.price{font-size:19px;font-weight:750;white-space:nowrap}.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px;margin:16px 0}.stack{display:grid;gap:14px}.split{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:20px}.form{max-width:520px;margin:25px auto}.stage{text-align:center;background:#33363a;border-top:2px solid #91979f;padding:9px;margin:0 auto 24px;max-width:480px;letter-spacing:.2em;color:#d2d5da;font-size:12px}.seats{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;max-width:520px;margin:0 auto}.seat{padding:0;aspect-ratio:1;border-radius:5px;background:#3d444b;color:#fff;font-size:11px}.seat.vip{background:#926b45}.seat.plus{background:#4b6c82}.seat.chosen{background:var(--accent);color:#141810}.seat:disabled{background:#25282c;color:#777;opacity:1}.seat.blocked{background:#52343b;color:#f0a2ab}.legend{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0;font-size:12px;color:var(--muted)}.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);font-size:13px}th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}td button{font-size:12px;padding:7px 10px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tabs button{padding:9px 13px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:20px}.stat strong{display:block;font-size:30px;letter-spacing:-.04em;margin-top:8px}.bar{height:8px;background:var(--accent);border-radius:2px;min-width:0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wide{grid-column:1/-1}.empty{padding:35px;text-align:center;color:var(--muted)}.status{font-size:12px;font-weight:700;color:#d1ee70}.status.off{color:#d2a4a4}.warning{padding:12px 15px;border:1px solid #655b3b;background:#302a1e;border-radius:6px;color:#e8d4a0;font-size:13px}.timer{font-variant-numeric:tabular-nums;color:var(--accent)}#notice{position:fixed;right:24px;bottom:24px;z-index:30;max-width:min(420px,90vw);padding:14px 18px;background:#e1f3a5;color:#18200d;border-radius:7px;box-shadow:0 12px 30px #0006;display:none}#notice.error{background:#ffd1d5;color:#4a111a}.preview{max-width:260px;max-height:160px;object-fit:contain}.order{display:grid;gap:12px}.qr{background:white;padding:8px;width:140px;height:140px;object-fit:contain}@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters input:first-child{grid-column:1/-1}.stats{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.nav{gap:15px}.hero .copy{padding:26px}}@media(max-width:550px){main{padding:18px 15px 45px}.nav{padding:12px 15px;gap:12px}.nav .spacer{display:none}.nav .mode{order:5}.brand{font-size:24px}.hero{grid-template-columns:1fr}.hero-art{min-height:180px}.grid{grid-template-columns:1fr}.poster{height:205px}.panel{padding:15px}.formgrid{grid-template-columns:1fr}.seats{gap:4px}.seat{font-size:10px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:22px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.poster-date{position:absolute;top:14px;right:16px;text-align:right;font-size:17px;font-weight:650;letter-spacing:-.03em;z-index:1;line-height:1.15;text-shadow:0 1px 5px #0007}.poster-date small{font-size:10px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#e0e0df}.hero-mark{position:absolute;top:26px;right:28px;text-align:right;font-size:18px;font-weight:700;letter-spacing:.08em;color:#e5e6e3;z-index:1}.hero-mark small{font-size:12px;letter-spacing:0;font-weight:400}.hero-art .eyebrow{margin-bottom:6px}.poster .artist{max-width:95%}.seat.chosen.vip,.seat.chosen.plus{background:var(--accent);color:#141810}
+/* Give the hall actual touch-sized controls instead of a shrink-to-content grid. */
+.seats{width:min(100%,520px);margin:0 auto}.stage{width:min(100%,480px)}.seat{min-height:28px}.split>div{min-width:0}@media(min-width:901px){.split>div:last-child{align-self:start;position:sticky;top:82px}}@media(max-width:550px){.seats{width:100%;gap:3px}.seat{min-height:24px}.filters[style]{grid-template-columns:1fr!important}.hero-mark{top:14px;right:18px}}
+/* Expanded editorial catalogue */
+main,.nav{max-width:1510px}.catalog-top{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:6px 0 20px;flex-wrap:wrap}.catalog-top h2{font-size:35px;margin-top:6px}.quicknav,.hero-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.hero6{min-height:410px;grid-template-columns:1.55fr 1fr;background-position:center;background-size:cover;isolation:isolate;border-radius:12px}.hero6:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0d1014ed 4%,#0d101499 55%,#0d1014bb);z-index:-1}.hero6 .copy{padding:42px;gap:15px}.hero6 h1{font-size:clamp(48px,6vw,86px)}.hero6 h3{font-size:25px}.hero-side{align-self:end;margin:28px;display:grid;gap:10px;padding:20px;background:#15171bdd;border:1px solid #ffffff26;border-radius:9px;backdrop-filter:blur(14px)}.hero-side a{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:12px;border-top:1px solid #ffffff20;padding-top:10px}.hero-side small{display:block}.mini-photo{height:48px;border-radius:5px;background-position:center;background-size:cover}.slides-count{display:flex;gap:7px;margin-top:10px}.slide-dot{width:26px;height:5px;padding:0;border:0;background:#ffffff55}.slide-dot.current{background:var(--accent)}.genre-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.genre-tile{min-height:122px;display:flex;flex-direction:column;justify-content:end;align-items:start;gap:3px;position:relative;isolation:isolate;background-size:cover;background-position:center;color:white;overflow:hidden;padding:15px;text-align:left;border:1px solid #ffffff20}.genre-tile:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#101318ed,#10131833);z-index:-1}.genre-tile:hover{color:var(--accent);border-color:var(--accent)}.genre-tile span{font-size:17px}.genre-tile small{color:#ddd}.collections{margin-bottom:38px}#catalog-start{scroll-margin-top:100px}.filter-chips{margin-bottom:12px}.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.card{position:relative}.poster{height:235px}.poster:before{background:linear-gradient(0deg,#0a0c11e0,transparent 65%),linear-gradient(180deg,#0a0c1166,transparent 40%)}.favorite{position:absolute;z-index:3;top:10px;right:10px;width:36px;height:36px;padding:0;border-radius:50%;background:#15171cbb;color:white;font-size:23px;border:1px solid #ffffff40}.favorite[aria-pressed=true]{color:var(--accent)}.poster-date{top:55px;right:14px}.city-section{margin-top:42px}.city-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.city-grid button{display:flex;align-items:start;flex-direction:column;text-align:left;padding:17px}.help-band{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:42px;padding:30px;background:#222823;border:1px solid #414a39;border-radius:10px}.help-band h2{margin:8px 0}.catalog-disclaimer{margin-top:22px;font-size:12px}.card .content{min-height:157px}.card .content .line{margin-top:auto}@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.genre-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:750px){.hero6{grid-template-columns:1fr}.hero6 .copy{padding:25px}.hero-side{margin:0 20px 20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.city-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.genre-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.genre-tile{padding:9px;min-height:94px}.genre-tile span{font-size:13px}.help-band{align-items:start;flex-direction:column}}@media(max-width:450px){.grid{gap:10px}.poster{height:160px;padding:10px}.poster .artist{font-size:25px}.poster .genre{font-size:9px;left:8px;top:9px}.card .content{padding:10px}.card .content h3{font-size:16px}.card .price{font-size:16px}.card .btn{font-size:12px;padding:8px 10px}.favorite{width:28px;height:28px;font-size:18px;top:7px;right:7px}.poster-date{font-size:13px;top:42px}.hero6 h1{font-size:46px}.hero6 .copy{padding:20px}.hero-side{padding:12px}.genre-grid{gap:6px}.genre-tile{min-width:0}.catalog-top h2{font-size:29px}}
+
+.card-edit{display:block;text-align:center;margin-top:12px;width:100%}.editor-preview{display:grid;grid-template-columns:1fr minmax(0,320px);gap:20px;align-items:start;padding:20px;border:1px solid #383b42;border-radius:12px}.editor-preview .poster{min-height:180px}.admin-events .content{gap:9px}.admin-events .poster{min-height:145px}.admin-events .content button{width:100%}.admin-events small{color:#aaa}@media(max-width:600px){.editor-preview{grid-template-columns:1fr;padding:12px}}
+
+.availability{font-size:.82rem;color:#b9c9b0;margin:6px 0 12px}.availability.low{color:#f3bc75}#verifyResult .panel{border:1px solid #53634a}.seat:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #caff5a;outline-offset:3px}
+
+/* 9.0: restrained motion, accessible interaction and editorial ranking. */
+.trends{margin:0 0 42px;padding:24px;background:linear-gradient(115deg,#20251d,#191b1e 55%);border:1px solid #3b4432;border-radius:12px;box-shadow:0 8px 36px #0002}.trends .sectionhead{margin:0 0 10px}.trends h2{margin-top:5px}.trend-tabs{display:flex;gap:6px;flex-wrap:wrap}.trend-tabs button{font-size:13px;padding:8px 12px}.trend-tabs [aria-pressed=true]{background:var(--accent);color:#141810;border-color:var(--accent)}.trend-note{font-size:13px;margin:0 0 17px}.trend-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.trend-item{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto 1fr;gap:8px;align-items:center;padding:11px;background:#141719;border:1px solid #393e3b;border-radius:8px;min-width:0;transition:border-color .2s,box-shadow .2s,transform .2s}.trend-rank{font-size:24px;font-weight:800;letter-spacing:-.06em;color:var(--accent);grid-row:1;grid-column:1}.trend-photo{height:66px;background-size:cover;background-position:center;border-radius:5px;grid-column:2/4}.trend-info{grid-row:2;grid-column:1/3;min-width:0;display:grid;gap:3px}.trend-info strong{font-size:16px;overflow-wrap:anywhere}.trend-info small{font-size:11px}.trend-info>span{font-size:11px;color:#b9c9b0}.trend-info b{font-size:13px}.trend-arrow{grid-row:2;grid-column:3;color:var(--accent)}.recent-section{margin:38px 0}.recent-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.recent-item{display:grid;grid-template-columns:70px 1fr;align-items:center;gap:12px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px;min-width:0}.recent-item small{display:block}.recent-item b{overflow-wrap:anywhere}.seat.occupied{background:#25282c;color:#73777c}.hero6 .copy{animation:appear9 .36s ease-out both}.trends{animation:appear9 .35s ease-out both}.card{transition:box-shadow .2s,border-color .2s,transform .2s}.poster{transition:filter .25s}.btn:not(.secondary),button:not(.secondary):not(.seat):not(.favorite):not(.slide-dot){transition:background .18s,box-shadow .2s,transform .18s}.hero-actions .btn{box-shadow:0 0 22px #d1ee7026}.favorite[aria-pressed=true]{text-shadow:0 0 8px #d1ee7066}@keyframes appear9{from{opacity:.65;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@media(hover:hover) and (pointer:fine){.card:hover,.trend-item:hover{border-color:#a1bb65;box-shadow:0 8px 28px #0006,0 0 18px #d1ee7012;transform:translateY(-3px)}.card:hover .poster{filter:brightness(1.08)}.btn:not(.secondary):hover{box-shadow:0 0 20px #d1ee7040}.recent-item:hover{border-color:var(--accent)}}@media(max-width:1100px){.trend-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.recent-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.trends{padding:14px}.trends .sectionhead{align-items:flex-start;flex-direction:column;gap:10px}.trend-grid{grid-template-columns:1fr}.trend-item{grid-template-columns:32px 64px minmax(0,1fr) auto;grid-template-rows:auto;gap:10px}.trend-photo{grid-column:2;height:52px}.trend-info{grid-row:1;grid-column:3}.trend-arrow{grid-row:1;grid-column:4}.recent-grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.card:hover,.trend-item:hover{transform:none}}
+
+body{isolation:isolate}header{position:sticky;z-index:10}main,footer{position:relative;z-index:1}
+</style></head><body><header><div class="nav"><a class="brand" href="#home">ПУЛЬС<span>.</span></a><a href="#home">Афиша</a><a href="#about">О проекте</a><div class="spacer"></div><span id="mode" class="mode"></span><a href="#cart" id="cartLink">Корзина</a><a href="#profile" id="accountLink">Войти</a><a href="#admin" id="adminLink">Администрация</a></div></header><main id="app" tabindex="-1"><p>Загрузка...</p></main><footer><div class="nav"><a class="brand" href="#home">ПУЛЬС<span>.</span></a><span>Концертная афиша · учебный проект</span><div class="spacer"></div><a href="#about">Контакты</a><a href="#admin">Администрация</a></div></footer><div id="notice" role="status" aria-live="polite"></div><script>// Оставьте пустым для локальной демонстрации. Для облака укажите URL и publishable/anon key.
+// Никогда не вставляйте service_role или secret key.
+window.PULSE_CONFIG = {url: '', key: ''};
+</script><script>/* Shared data contract: local simulator and Supabase RPC. */
+const cfg=window.PULSE_CONFIG||{}, CLOUD=Boolean(cfg.url&&cfg.key), KEY='pulse5-db', SESSION='pulse5-session';
+const uuid=()=>crypto.randomUUID?.()||'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>(c==='x'?Math.random()*16|0:(Math.random()*16|0)&3|8).toString(16));
+const iso=(n=Date.now())=>new Date(n).toISOString(), active=t=>['reserved','sold'].includes(t.status), fail=s=>{throw Error(s)}, price=(c,s)=>Math.max(1,Math.round(c.base_price*(100-c.discount)/100*(s<=10?1.5:s<=30?1.2:1)));
+const seedRows=[['Моя Мишель','Большой сольный концерт','Москва','VK Stadium','Поп','2027-02-13',3500,0],['Би-2','Большой концерт','Санкт-Петербург','Ледовый дворец','Рок','2027-02-20',4200,10],['Cream Soda','Ночь электронной музыки','Москва','Atmosphere','Электроника','2027-03-05',2800,0],['Zoloto','Тёплый звук','Казань','Korston','Инди','2027-03-12',2400,0],['Антоха МС','Весенний тур','Москва','1930 Moscow','Хип-хоп','2027-03-20',2200,5],['СБПЧ','Музыка для всех','Санкт-Петербург','Космонавт','Инди','2027-04-04',2600,0]];
+seedRows.push(...[["Дельфин", "Концертная программа", "Москва", "Base", "Альтернатива", "2027-04-10", 3100, 0], ["Мот", "Большой весенний концерт", "Казань", "Татнефть Арена", "Поп", "2027-04-17", 3900, 10], ["Therr Maitz", "Live session", "Москва", "Музыкальный клуб", "Инди", "2027-04-24", 2900, 0], ["Пикник", "Вечер рок-музыки", "Санкт-Петербург", "БКЗ Октябрьский", "Рок", "2027-05-01", 3800, 0], ["ЛСП", "Весенний концерт", "Екатеринбург", "Теле-клуб", "Хип-хоп", "2027-05-08", 3200, 5], ["Tesla Boy", "Electronic live", "Москва", "Atmosphere", "Электроника", "2027-05-15", 2500, 15], ["Сироткин", "Акустический вечер", "Нижний Новгород", "Milo Concert Hall", "Инди", "2027-05-22", 2700, 0], ["Jony", "Большая сцена", "Краснодар", "Баскет-холл", "Поп", "2027-05-29", 4100, 0], ["Animal ДжаZ", "Концерт группы", "Екатеринбург", "Свобода", "Рок", "2027-06-05", 3000, 0], ["Маркул", "Летний концерт", "Санкт-Петербург", "А2", "Хип-хоп", "2027-06-12", 3400, 0], ["Наадя", "Камерный концерт", "Москва", "16 Тонн", "Инди", "2027-06-19", 2300, 0], ["Баста", "Большой летний концерт", "Ростов-на-Дону", "Концертная площадка", "Хип-хоп", "2027-06-26", 4900, 0]]);
+function makeSeed(){return {catalogV6:true,users:[{id:'admin',email:'admin@example.com',full_name:'Администратор',phone:'',role:'admin',blocked:false,password:'admin123',created_at:iso()},{id:'user',email:'user@example.com',full_name:'Покупатель',phone:'',role:'user',blocked:false,password:'user123',created_at:iso()}],concerts:seedRows.map((r,i)=>({id:String(i+1),artist:r[0],title:r[1],city:r[2],venue:r[3],genre:r[4],date_time:r[5]+'T16:00:00Z',base_price:r[6],discount:r[7],total_seats:i===1?80:60,published:true,poster_url:'',description:'Концертная программа с живым звуком. Демонстрационное событие.',created_at:iso()})),tickets:[],orders:[],blocks:[],audit:[]}}
+function db(){let raw=localStorage.getItem(KEY);if(!raw)return makeSeed();let d=JSON.parse(raw);if(!d.catalogV6){for(let c of makeSeed().concerts.slice(6))if(!d.concerts.some(x=>x.id===c.id))d.concerts.push(c);d.catalogV6=true;}return d}
+function store(d){const raw=JSON.stringify(d);if(localStorage.getItem(KEY)!==raw)localStorage.setItem(KEY,raw)}function clean(u){if(!u)return null;let {password,...p}=u;return p}function expire(d){for(let t of d.tickets)if(t.status==='reserved'&&Date.parse(t.expires_at)<=Date.now()){t.status='expired';t.updated_at=iso()}}
+function localSnapshot(d){let u=d.users.find(u=>u.id===sessionStorage.getItem(SESSION)&&!u.blocked),adm=u?.role==='admin';return {me:clean(u),concerts:d.concerts.filter(c=>c.published||adm||d.tickets.some(t=>t.concert_id===c.id&&t.user_id===u?.id)),busy:d.tickets.filter(t=>active(t)&&(adm||d.concerts.some(c=>c.id===t.concert_id&&c.published))).map(({concert_id,seat_number,status})=>({concert_id,seat_number,status})),blocks:d.blocks.filter(b=>adm||d.concerts.some(c=>c.id===b.concert_id&&c.published)),tickets:d.tickets.filter(t=>adm||t.user_id===u?.id),orders:d.orders.filter(o=>adm||o.user_id===u?.id),users:d.users.filter(p=>adm||p.id===u?.id).map(clean),audit:adm?d.audit:[]}}
+async function lock(fn){return navigator.locks?navigator.locks.request('pulse5-write',fn):fn()}
+function localAction(d,u,a,p){let adm=u.role==='admin',c=d.concerts.find(c=>c.id===p.concert_id),t=d.tickets.find(t=>t.id===p.id),o=d.orders.find(o=>o.id===p.id),now=Date.now();if(a==='reserve'){let seats=[...new Set(p.seats)];if(!c?.published||Date.parse(c.date_time)<=now)fail('Концерт недоступен');if(!seats.length||seats.length+d.tickets.filter(t=>t.user_id===u.id&&t.status==='reserved').length>8)fail('В корзине не более 8 мест');for(let s of seats)if(!Number.isInteger(s)||s<1||s>c.total_seats||d.blocks.some(b=>b.concert_id===c.id&&b.seat_number===s)||d.tickets.some(t=>t.concert_id===c.id&&t.seat_number===s&&active(t)))fail('Место '+s+' недоступно');for(let s of seats)d.tickets.push({id:uuid(),concert_id:c.id,user_id:u.id,seat_number:s,price:price(c,s),status:'reserved',created_at:iso(),expires_at:iso(now+900000),qr_code:uuid(),updated_at:iso()})}else if(a==='cancel_ticket'||a==='extend'){if(!t||t.status!=='reserved'||(!adm&&t.user_id!==u.id))fail('Бронь недоступна');if(a==='extend'){if(!adm)fail('Нет доступа');t.expires_at=iso(Math.min(Date.parse(t.expires_at)+900000,now+3600000))}else t.status='cancelled';t.updated_at=iso()}else if(a==='checkout'){let ids=[...new Set(p.ids)],ts=d.tickets.filter(t=>ids.includes(t.id)&&t.user_id===u.id&&t.status==='reserved'&&Date.parse(d.concerts.find(c=>c.id===t.concert_id)?.date_time)>now);if(!ids.length||ids.length!==ts.length||!['demo_card','demo_sbp'].includes(p.payment_method))fail('Бронь изменилась или истекла');let id=uuid();d.orders.unshift({id,user_id:u.id,total_amount:ts.reduce((n,t)=>n+t.price,0),status:'paid',payment_method:p.payment_method,created_at:iso(),items:ts.map(t=>({id:uuid(),order_id:id,ticket_id:t.id,price:t.price}))});for(let t of ts){t.status='sold';t.purchased_at=iso();t.updated_at=iso()}}else if(a==='refund'){if(!o||o.status!=='paid'||(!adm&&o.user_id!==u.id))fail('Возврат недоступен');let ts=d.tickets.filter(t=>o.items.some(i=>i.ticket_id===t.id));if(!adm&&ts.some(t=>Date.parse(d.concerts.find(c=>c.id===t.concert_id).date_time)<=now+86400000))fail('Возврат возможен не позднее 24 часов');o.status='refunded';for(let t of ts){t.status='refunded';t.updated_at=iso()}}else if(a==='profile'){if(!p.full_name?.trim())fail('Укажите имя');u.full_name=p.full_name.trim().slice(0,120);u.phone=(p.phone||'').slice(0,40)}else{if(!adm)fail('Нет доступа');if(a==='save_concert'){for(let k of ['artist','title','city','venue','genre'])if(!p[k]?.trim())fail('Заполните '+k);if(!Number.isInteger(p.total_seats)||p.total_seats<10||p.total_seats>300||p.total_seats%10||!Number.isInteger(p.base_price)||p.base_price<1||p.base_price>1000000||!Number.isInteger(p.discount)||p.discount<0||p.discount>90||!Number.isFinite(Date.parse(p.date_time)))fail('Проверьте параметры концерта');if(p.poster_url&&!/^(https:\/\/|data:image\/(png|jpeg|webp);base64,)/i.test(p.poster_url))fail('Некорректная афиша');let old=d.concerts.find(c=>c.id===p.id);if(p.id&&!old)fail('Концерт не найден');if(old){if(d.tickets.some(t=>t.concert_id===old.id&&active(t)&&t.seat_number>p.total_seats)||d.blocks.some(b=>b.concert_id===old.id&&b.seat_number>p.total_seats))fail('Нельзя удалить занятые или закрытые места');Object.assign(old,p)}else d.concerts.push({...p,id:uuid(),created_at:iso()})}else if(a==='archive'){let c=d.concerts.find(c=>c.id===p.id);if(!c)fail('Концерт не найден');c.published=false}else if(a==='block_seat'){let s=p.seat_number;if(!c||!Number.isInteger(s)||s<1||s>c.total_seats||d.tickets.some(t=>t.concert_id===c.id&&t.seat_number===s&&active(t)))fail('Место недоступно');let i=d.blocks.findIndex(b=>b.concert_id===c.id&&b.seat_number===s);if(i<0)d.blocks.push({concert_id:c.id,seat_number:s});else d.blocks.splice(i,1)}else if(a==='user'){let target=d.users.find(pu=>pu.id===p.id);if(!target||target.id===u.id)fail('Нельзя менять собственные права');if(p.field==='blocked'){target.blocked=!target.blocked;if(target.blocked)for(let t of d.tickets)if(t.user_id===target.id&&t.status==='reserved'){t.status='cancelled';t.updated_at=iso()}}else if(p.field==='role')target.role=target.role==='admin'?'user':'admin';else fail('Неизвестное поле')}else fail('Неизвестное действие')};d.audit.unshift({id:uuid(),actor:u.id,action:a,created_at:iso(),details:{id:p.id||p.concert_id||''}});d.audit=d.audit.slice(0,200)}
+let client=null;
+async function initData(){if(CLOUD){if(!/^https:\/\//.test(cfg.url)||/^sb_secret_/.test(cfg.key))fail('Используйте HTTPS URL и публичный ключ');let mod=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');client=mod.createClient(cfg.url,cfg.key)}else if(!localStorage.getItem(KEY))store(makeSeed())}
+async function snapshot(){if(CLOUD){let {data,error}=await client.rpc('pulse_snapshot');if(error)throw error;return data}return lock(()=>{let d=db();expire(d);store(d);return localSnapshot(d)})}
+async function mutate(a,p){if(CLOUD){let {data,error}=await client.rpc('pulse_action',{action:a,payload:p});if(error)throw error;return data}return lock(()=>{let d=db();expire(d);let u=d.users.find(u=>u.id===sessionStorage.getItem(SESSION)&&!u.blocked);if(!u)fail('Необходимо войти');localAction(d,u,a,p);store(d);return localSnapshot(d)})}
+async function auth(email,password,name,phone,register,adminOnly){email=email.trim().toLowerCase();if(CLOUD){let result=register?await client.auth.signUp({email,password,options:{data:{full_name:name,phone}}}):await client.auth.signInWithPassword({email,password});if(result.error)throw result.error;if(register&&!result.data.session)return 'confirm';let s=await snapshot();if(!s.me||(adminOnly&&s.me.role!=='admin')){await client.auth.signOut();fail('Нет доступа')}return s}return lock(()=>{let d=db(),u=d.users.find(u=>u.email===email);if(register){if(u)fail('Email уже зарегистрирован');if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254||password.length<6||!name.trim()||name.trim().length>120||phone.length>40)fail('Проверьте имя и пароль');u={id:uuid(),email,password,full_name:name.trim(),phone,role:'user',blocked:false,created_at:iso()};d.users.push(u);store(d)}if(!u||u.password!==password||u.blocked||(adminOnly&&u.role!=='admin'))fail('Неверные данные или нет доступа');sessionStorage.setItem(SESSION,u.id);expire(d);store(d);return localSnapshot(d)})}
+async function logout(){if(CLOUD){let {error}=await client.auth.signOut();if(error)throw error}else sessionStorage.removeItem(SESSION);return snapshot()}
+</script><script>/* QRCode for JavaScript, Kazuhiko Arase, MIT. */
+(function(){const modules={},cache={};
+modules["./QR8bitByte"]=function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+};
+modules["./QRBitBuffer"]=function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+};
+modules["./QRErrorCorrectLevel"]=function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+};
+modules["./QRMaskPattern"]=function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+};
+modules["./QRMath"]=function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+};
+modules["./QRMode"]=function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+};
+modules["./QRPolynomial"]=function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+};
+modules["./QRRSBlock"]=function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+};
+modules["./QRUtil"]=function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+};
+modules["./index"]=function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+};
+function require(n){if(cache[n])return cache[n].exports;let m=cache[n]={exports:{}};modules[n](m,m.exports,require);return m.exports;}window.PulseQR=require("./index");})();
+</script><script>const $=id=>document.getElementById(id), E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), money=n=>Number(n).toLocaleString('ru-RU')+' ₽', dt=s=>s?new Date(s).toLocaleString('ru-RU',{timeZone:'Europe/Moscow',day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):'—', day=s=>new Date(s).toLocaleDateString('ru-RU',{timeZone:'Europe/Moscow',day:'numeric',month:'long'}), dateInput=s=>s?new Date(Date.parse(s)+10800000).toISOString().slice(0,16):'', opts=(a,v)=>a.map(x=>`<option value="${E(x)}" ${x===v?'selected':''}>${E(x)}</option>`).join('');
+const statuses={reserved:'Активна',sold:'Оплачен',cancelled:'Отменена',expired:'Истекла',refunded:'Возврат',paid:'Оплачен'};
+let S={concerts:[],tickets:[],orders:[],users:[],busy:[],blocks:[],audit:[],me:null},page='home',id='',selected=new Set(),tab='overview',editId='',hallId='',next='',pendingSeats=null,busy=false,noticeTimer,query={q:'',city:'',genre:'',date:'',sort:'date'},booking={q:'',status:'',concert:''};
+const me=()=>S.me, admin=()=>me()?.role==='admin', mine=()=>S.tickets.filter(t=>t.user_id===me()?.id), cart=()=>mine().filter(t=>t.status==='reserved'), concert=i=>S.concerts.find(c=>c.id===i), person=i=>S.users.find(u=>u.id===i), sum=a=>a.reduce((n,t)=>n+t.price,0), blocked=(c,s)=>S.blocks.some(b=>b.concert_id===c&&b.seat_number===s), occupied=(c,s)=>S.busy.some(t=>t.concert_id===c&&t.seat_number===s), status=s=>`<span class="status ${['expired','refunded','cancelled'].includes(s)?'off':''}">${E(statuses[s]||s)}</span>`;
+const palette=['#39434a','#563a37','#294754','#514737','#37483b','#464057'];
+function poster(c){let url=c.poster_url||'';if(!/^(https:\/\/|data:image\/(png|jpeg|webp);base64,)/i.test(url))url='';let i=Math.max(0,S.concerts.findIndex(x=>x.id===c.id))%palette.length;return `background-color:${palette[i]};${url?'background-image:url(&quot;'+E(url.replace(/["\\\r\n]/g,''))+'&quot;)':''}`}
+function show(msg,error=false){let n=$('notice');n.textContent=msg;n.className=error?'error':'';n.style.display='block';clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>n.style.display='none',4500)}
+function sync(){ $('cartLink').textContent='Корзина'+(cart().length?' · '+cart().length:'');$('accountLink').textContent=me()?me().full_name:'Войти';$('mode').textContent=CLOUD?'SUPABASE':'ДЕМО · локально';$('adminLink').style.display=admin()?'':'none'}
+function go(path){if(location.hash==='#'+path){route()}else location.hash=path}
+function route(){let path;try{path=decodeURIComponent(location.hash.slice(1)||'home')}catch{path='home'}let [p,c]=path.split('/');if(p==='admin'&&c){duplicateDraft=null;tab='concerts';editId=c==='new'?'new':concert(c)?c:'';}if(p==='admin'&&!c&&page!=='admin'){editId='';duplicateDraft=null}if(p!==page||c!==id)selected.clear();page=p;id=c||'';if(page==='concert')rememberEvent(concert(id));if(pendingSeats&&page==='concert'&&id===pendingSeats.id&&me()){selected=new Set(pendingSeats.seats);pendingSeats=null}render();window.scrollTo(0,0)}
+function requireUser(){if(me())return true;next=page+(id?'/'+id:'');go('login');return false}
+async function op(a,p,success,after){if(busy){show('Выполняется другой запрос');return false;}busy=true;try{S=await mutate(a,p);if(after)after();render();if(success)show(success);return true}catch(e){show(e.message||'Ошибка операции',true);try{S=await snapshot();if(page==='admin'&&tab==='concerts'&&editId&&admin())sync();else render()}catch{}return false}finally{busy=false}}
+function view(html){$('app').innerHTML=html;sync();tick()}
+function availability(c){let free=[];for(let i=1;i<=c.total_seats;i++)if(!occupied(c.id,i)&&!blocked(c.id,i))free.push(i);return {count:free.length,min:free.length?Math.min(...free.map(i=>price(c,i))):null}}
+function availabilityLabel(c){let a=availability(c);return a.count?`${a.count} из ${c.total_seats} мест свободно`:'Все места заняты'}
+function card(c){return `<article class="card"><button class="favorite" data-id="${E(c.id)}" aria-label="${favorites.has(c.id)?'Удалить из избранного':'В избранное'}" aria-pressed="${favorites.has(c.id)}" onclick="toggleFavorite(this.dataset.id)">${favorites.has(c.id)?'♥':'♡'}</button><a href="#concert/${E(c.id)}" class="poster" style="${visual(c)}"><span class="genre">${E(c.genre)}${c.discount?' · −'+c.discount+'%':''}</span><span class="poster-date">${E(day(c.date_time))}<br><small>${E(c.city)}</small></span><span class="artist">${E(c.artist)}</span></a><div class="content"><div class="eyebrow">${E(day(c.date_time))} · ${E(c.city)}</div><h3><a href="#concert/${E(c.id)}">${E(c.title)}</a></h3><p>${E(c.venue)}</p><div class="availability ${availability(c).count<=8?'low':''}">${availabilityLabel(c)}</div><div class="line"><span class="price">${availability(c).count?'от '+money(availability(c).min):'Нет мест'}</span><a class="btn secondary" href="#concert/${E(c.id)}">Билеты →</a></div>${admin()?`<a class="btn secondary card-edit" href="#admin/${E(c.id)}">Редактировать событие</a>`:''}</div></article>`}
+function filtered(){let a=S.concerts.filter(c=>c.published&&Date.parse(c.date_time)>Date.now()&&(!query.q||[c.artist,c.title,c.city,c.venue].join(' ').toLowerCase().includes(query.q.toLowerCase()))&&(!query.city||c.city===query.city)&&(!query.genre||c.genre===query.genre)&&(!query.date||dateInput(c.date_time).slice(0,10)===query.date));return a.filter(c=>(!onlyDeals||c.discount>0)&&(!onlyFavorites||favorites.has(c.id))).sort((a,b)=>query.sort==='price'?(availability(a).min??Infinity)-(availability(b).min??Infinity):Date.parse(a.date_time)-Date.parse(b.date_time))}
+function filter(){for(let k of Object.keys(query))query[k]=$('f_'+k).value;$('cards').innerHTML=filtered().map(card).join('')||'<div class="empty">Событий не найдено</div>';$('found').textContent=filtered().length+' событий';document.querySelector('.quicknav button')?.replaceChildren('♡ Избранное ('+favorites.size+')')}
+let heroIndex=0, onlyFavorites=false, onlyDeals=false, favorites=new Set();try{favorites=new Set(JSON.parse(localStorage.getItem('pulse-favorites')||'[]'))}catch{}
+const photos={ 'Поп':'photo-1501386761578-eac5c94b800a','Рок':'photo-1524368535928-5b5e00ddc76b','Электроника':'photo-1571266028243-d220c9a7a157','Инди':'photo-1521337581100-8ca9a73a5f79','Хип-хоп':'photo-1493225457124-a3eb161ffa5f','Альтернатива':'photo-1506157786151-b8491531f063'};
+function visual(c){return c.poster_url?poster(c):poster({...c,poster_url:'https://images.unsplash.com/'+(photos[c.genre]||photos['Поп'])+'?auto=format&fit=crop&w=1000&q=80'})}
+function toggleFavorite(i){favorites.has(i)?favorites.delete(i):favorites.add(i);try{localStorage.setItem('pulse-favorites',JSON.stringify([...favorites]))}catch{}if(page==='home'||page==='catalog')filter();}
+function jumpFilter(genre='',deals=false,favs=false){query={q:'',city:'',genre,date:'',sort:'date'};onlyDeals=deals;onlyFavorites=favs;catalog();document.getElementById('catalog-start')?.scrollIntoView({behavior:'smooth',block:'start'})}
+function slide(n){heroIndex+=n;catalog()}
+let trendMode='demand', recent=[];try{const r=JSON.parse(localStorage.getItem('pulse-recent')||'[]');if(Array.isArray(r))recent=r.filter(x=>typeof x==='string').slice(0,8)}catch{}
+function rememberEvent(c){if(!c?.published)return;recent=[c.id,...recent.filter(x=>x!==c.id)].slice(0,8);try{localStorage.setItem('pulse-recent',JSON.stringify(recent))}catch{}}
+function trendScore(c){return S.busy.filter(t=>t.concert_id===c.id).length}
+function trendList(events){const ranked=events.filter(c=>availability(c).count>0).sort((a,b)=>trendMode==='soon'?Date.parse(a.date_time)-Date.parse(b.date_time):trendMode==='deals'?b.discount-a.discount||Date.parse(a.date_time)-Date.parse(b.date_time):trendScore(b)-trendScore(a)||Date.parse(a.date_time)-Date.parse(b.date_time)).filter(c=>trendMode!=='deals'||c.discount>0).slice(0,5);return `<section class="trends" aria-label="Тренд-лист"><div class="sectionhead"><div><span class="eyebrow">ПУЛЬС / Выбор недели</span><h2>Тренд-лист</h2></div><div class="trend-tabs">${[['demand','По спросу'],['soon','Скоро'],['deals','Топ скидок']].map(([k,v])=>`<button class="secondary" aria-pressed="${trendMode===k}" onclick="setTrend('${k}')">${v}</button>`).join('')}</div></div><p class="trend-note">${trendMode==='demand'?'По числу активных броней и проданных мест. При равенстве — ближайшие даты.':trendMode==='soon'?'Ближайшие события со свободными местами.':'События с наибольшей скидкой.'}</p><div class="trend-grid">${ranked.map((c,i)=>`<a class="trend-item" href="#concert/${E(c.id)}"><span class="trend-rank">${String(i+1).padStart(2,'0')}</span><span class="trend-photo" style="${visual(c)}"></span><span class="trend-info"><strong>${E(c.artist)}</strong><small>${E(day(c.date_time))} · ${E(c.city)}</small><span>${trendMode==='demand'?trendScore(c)+' занято':trendMode==='deals'?'−'+c.discount+'%':availability(c).count+' мест'}</span><b>от ${money(availability(c).min)}</b></span><span class="trend-arrow">↗</span></a>`).join('')||'<p>Подходящих событий пока нет.</p>'}</div></section>`}
+function setTrend(k){if(!['demand','soon','deals'].includes(k))return;trendMode=k;let events=S.concerts.filter(c=>c.published&&Date.parse(c.date_time)>Date.now());let el=document.querySelector('.trends');if(el){el.outerHTML=trendList(events);document.querySelector('.trend-tabs [aria-pressed=true]')?.focus({preventScroll:true})}}
+function recentList(events){const list=recent.map(i=>events.find(c=>c.id===i)).filter(Boolean).slice(0,4);return list.length?`<section class="recent-section"><div class="sectionhead"><h2>Недавно смотрели</h2><button class="secondary" onclick="clearRecent()">Очистить</button></div><div class="recent-grid">${list.map(c=>`<a href="#concert/${E(c.id)}" class="recent-item"><span class="mini-photo" style="${visual(c)}"></span><span><b>${E(c.artist)}</b><small>${E(day(c.date_time))} · ${E(c.city)}</small></span></a>`).join('')}</div></section>`:''}
+function clearRecent(){recent=[];try{localStorage.removeItem('pulse-recent')}catch{}document.querySelector('.recent-section')?.remove()}
+
+function catalog(){let events=S.concerts.filter(c=>c.published&&Date.parse(c.date_time)>Date.now()).sort((a,b)=>Date.parse(a.date_time)-Date.parse(b.date_time)), featured=events.slice(0,5),c=featured[((heroIndex%featured.length)+featured.length)%featured.length],genres=[...new Set(events.map(c=>c.genre))];view(`<div class="catalog-top"><div><span class="eyebrow">Концертная афиша</span><h2>Афиша концертов</h2></div><div class="quicknav"><button class="secondary" onclick="jumpFilter('',false,true)">♡ Избранное (${favorites.size})</button><button class="secondary" onclick="jumpFilter('',true)">Спецпредложения</button></div></div>${c?`<section class="hero hero6" style="${visual(c)}"><div class="copy"><span class="eyebrow">В центре внимания / ${E(c.city)}</span><h1>${E(c.artist)}</h1><h3>${E(c.title)}</h3><p>${E(day(c.date_time))} · ${E(c.venue)}</p><div class="hero-actions"><a class="btn" href="#concert/${E(c.id)}">${availability(c).count?'Билеты от '+money(availability(c).min):'Все места заняты'} →</a><button class="secondary" onclick="slide(-1)" aria-label="Предыдущий концерт">←</button><button class="secondary" onclick="slide(1)" aria-label="Следующий концерт">→</button></div><div class="slides-count">${featured.map((_,i)=>`<button aria-label="Событие ${i+1}" class="slide-dot ${featured[i]===c?'current':''}" onclick="heroIndex=${i};catalog()"></button>`).join('')}</div></div><aside class="hero-side"><span class="eyebrow">Скоро на сцене</span>${featured.filter(x=>x!==c).slice(0,3).map(x=>`<a href="#concert/${E(x.id)}"><span class="mini-photo" style="${visual(x)}"></span><span><b>${E(x.artist)}</b><small>${E(day(x.date_time))} · ${E(x.city)}</small></span><span>↗</span></a>`).join('')}</aside></section>`:''}${trendList(events)}<section class="collections"><div class="sectionhead"><h2>Выберите настроение</h2><span class="muted">Музыка на любой вкус</span></div><div class="genre-grid">${genres.map((g,i)=>`<button class="genre-tile" style="${visual(events.find(x=>x.genre===g))}" onclick="jumpFilter(this.dataset.genre)" data-genre="${E(g)}"><span>${E(g)}</span><small>${events.filter(x=>x.genre===g).length} событий →</small></button>`).join('')}</div></section><div class="sectionhead" id="catalog-start"><h2>Все концерты</h2><span class="muted" id="found"></span></div><div class="quicknav filter-chips"><button class="${!onlyDeals&&!onlyFavorites?'':'secondary'}" onclick="jumpFilter()">Все события</button><button class="${onlyDeals?'':'secondary'}" onclick="jumpFilter('',true)">Со скидкой</button><button class="${onlyFavorites?'':'secondary'}" onclick="jumpFilter('',false,true)">Избранное</button></div><div class="filters"><input id="f_q" aria-label="Поиск" placeholder="Поиск артиста, события или места" value="${E(query.q)}" oninput="filter()"><select id="f_city" aria-label="Город" onchange="filter()"><option value="">Все города</option>${opts([...new Set(events.map(c=>c.city))],query.city)}</select><select id="f_genre" aria-label="Жанр" onchange="filter()"><option value="">Все жанры</option>${opts(genres,query.genre)}</select><input id="f_date" aria-label="Дата" type="date" value="${E(query.date)}" onchange="filter()"><select id="f_sort" aria-label="Сортировка" onchange="filter()"><option value="date">По дате</option><option value="price" ${query.sort==='price'?'selected':''}>Сначала дешевле</option></select></div><div class="grid" id="cards"></div>${recentList(events)}<section class="city-section"><div class="sectionhead"><h2>Концерты в вашем городе</h2></div><div class="city-grid">${[...new Set(events.map(x=>x.city))].map(city=>`<button class="secondary" data-city="${E(city)}" onclick="jumpFilter();$('f_city').value=this.dataset.city;filter()"><b>${E(city)}</b><small>${events.filter(x=>x.city===city).length} событий →</small></button>`).join('')}</div></section><section class="help-band"><div><span class="eyebrow">Билеты без лишних шагов</span><h2>От афиши до первого ряда</h2><p>Выберите концерт, забронируйте место и получите электронный билет.</p></div><a class="btn" href="#profile">Личный кабинет →</a></section><p class="catalog-disclaimer">Демонстрационная афиша. Даты и площадки условные; фотографии передают атмосферу концертов и не изображают обязательно указанных артистов.</p>`);filter()}
+function seatMap(c,manage=false){return `<div class="stage">СЦЕНА</div><div class="seats">${Array.from({length:c.total_seats},(_,i)=>{let s=i+1,b=blocked(c.id,s),o=occupied(c.id,s),cl=b?'blocked':o?'occupied':selected.has(s)&&!manage?'chosen':s<=10?'vip':s<=30?'plus':'';return `<button class="seat ${cl}" aria-label="Место ${s}, ${money(price(c,s))}${b?', закрыто':o?', занято':''}" title="Место ${s} · ${money(price(c,s))}" ${o||(!manage&&b)?'disabled':''} ${!manage?`aria-pressed="${selected.has(s)}"`:''} onclick="${manage?'blockSeat':'selectSeat'}(${s})">${s}</button>`}).join('')}</div><div class="legend"><span><i class="dot" style="background:#926b45"></i>VIP ×1,5</span><span><i class="dot" style="background:#4b6c82"></i>Комфорт ×1,2</span><span><i class="dot" style="background:#3d444b"></i>Стандарт</span><span><i class="dot" style="background:#25282c"></i>Занято</span><span><i class="dot" style="background:#52343b"></i>Закрыто</span></div>`}
+function detail(){let c=concert(id);if(!c||!c.published&&!admin())return view('<div class="empty">Концерт недоступен. <a href="#home">К афише</a></div>');for(let s of selected)if(s>c.total_seats||occupied(c.id,s)||blocked(c.id,s))selected.delete(s);view(`<a class="muted" href="#home">← Все концерты</a><div class="sectionhead"><div class="stack"><div class="eyebrow">${E(c.genre)} / ${E(c.city)}</div><h1>${E(c.artist)}</h1><h3>${E(c.title)}</h3><p>${E(dt(c.date_time))} МСК · ${E(c.venue)}</p></div></div><div class="split"><div><div class="poster" style="height:240px;${visual(c)}"><span class="artist">${E(c.artist)}</span></div><div class="panel stack"><h2>Выберите места</h2><p class="availability">${availabilityLabel(c)}</p><div class="line"><button class="secondary" onclick="autoSeats()">Подобрать 2 места рядом</button><button class="secondary" onclick="selected.clear();detail()">Сбросить выбор</button></div>${seatMap(c)}<p>Выбранные места резервируются на 15 минут после добавления в корзину.</p></div></div><div><div class="panel stack"><h2>Ваш выбор</h2><div id="selection"></div><button id="reserveBtn" onclick="reserve()">Забронировать</button><small>Без комиссии · Демо-оплата</small></div><div class="panel stack"><h3>О концерте</h3><p>${E(c.description)}</p><p>Событие демонстрационное.</p></div></div></div>`);selection()}
+function autoSeats(){let c=concert(id);if(!c||!c.published||Date.parse(c.date_time)<=Date.now())return show('Концерт недоступен',true);if(cart().length>6)return show('В корзине недостаточно свободного лимита',true);let pairs=[];for(let i=1;i<c.total_seats;i++)if(i%10!==0&&![i,i+1].some(n=>occupied(c.id,n)||blocked(c.id,n)))pairs.push(i);pairs.sort((a,b)=>price(c,a)-price(c,b)||a-b);if(!pairs.length)return show('Нет двух соседних свободных мест',true);selected=new Set([pairs[0],pairs[0]+1]);detail()}
+function selection(){let c=concert(id);$('selection').innerHTML=selected.size?[...selected].map(s=>`<div class="line"><span>Место ${s}</span><b>${money(price(c,s))}</b></div>`).join('')+`<hr style="border:0;border-top:1px solid #444"><div class="line"><b>Итого</b><span class="price">${money([...selected].reduce((n,s)=>n+price(c,s),0))}</span></div>`:'<p>Выберите свободные места на схеме.</p>';$('reserveBtn').disabled=!selected.size||Date.parse(c.date_time)<=Date.now()||!c.published}
+function selectSeat(s){let c=concert(id);if(!c||!c.published||Date.parse(c.date_time)<=Date.now()||!Number.isInteger(s)||s<1||s>c.total_seats||occupied(c.id,s)||blocked(c.id,s))return show('Место недоступно',true);if(selected.has(s))selected.delete(s);else{if(selected.size+cart().length>=8)return show('В корзине не более 8 мест',true);selected.add(s)}let b=document.querySelector(`.seat[onclick="selectSeat(${s})"]`);b.classList.toggle('chosen',selected.has(s));b.setAttribute('aria-pressed',selected.has(s));selection()}
+async function reserve(){if(!me()){pendingSeats={id,seats:[...selected]};next='concert/'+id;go('login');return}await op('reserve',{concert_id:id,seats:[...selected]},'Бронь создана на 15 минут',()=>{selected.clear();go('cart')})}
+function authPage(){let reg=page==='register',adm=page==='adminlogin';view(`<div class="panel form stack"><div class="eyebrow">${adm?'Управление платформой':'Личный кабинет'}</div><h2>${reg?'Создать аккаунт':adm?'Вход администратора':'Войти'}</h2><form class="stack" onsubmit="submitAuth(event)">${reg?'<label>Имя и фамилия<input name="name" required maxlength="120" autocomplete="name"></label><label>Телефон<input name="phone" type="tel" maxlength="40" autocomplete="tel"></label>':''}<label>Email<input name="email" type="email" required maxlength="254" autocomplete="email"></label><label>Пароль<input name="password" type="password" required minlength="6" autocomplete="${reg?'new-password':'current-password'}"></label><button>${reg?'Зарегистрироваться':'Войти'}</button></form>${!adm?`<a href="#${reg?'login':'register'}">${reg?'Уже есть аккаунт? Войти':'Нет аккаунта? Регистрация'} →</a>`:''}${CLOUD?'':'<div class="warning">Локальная демонстрация. Не вводите реальные пароли.<br>user@example.com / user123<br>admin@example.com / admin123</div>'}</div>`)}
+async function submitAuth(e){e.preventDefault();if(busy)return;busy=true;let f=new FormData(e.target);try{let r=await auth(f.get('email'),f.get('password'),f.get('name')||'',f.get('phone')||'',page==='register',page==='adminlogin');if(r==='confirm'){show('Подтвердите email, затем войдите');go('login');return}S=r;let dest=page==='adminlogin'?'admin':next||'profile';next='';go(dest);show('Вы вошли')}catch(e){show(e.message,true)}finally{busy=false}}
+function ticketRow(t,actions=''){return `<tr><td>${E(concert(t.concert_id)?.artist||'Концерт')}<br><small>${E(concert(t.concert_id)?.venue||'')}</small></td><td>${t.seat_number}</td><td>${money(t.price)}</td><td>${status(t.status)}</td><td>${actions}</td></tr>`}
+function table(head,rows){return `<div class="tablewrap"><table><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows||`<tr><td colspan="${head.length}">Нет данных</td></tr>`}</tbody></table></div>`}
+function cartView(checkout=false){if(!requireUser())return;let a=cart();view(`<div class="sectionhead"><h1>${checkout?'Оформление':'Корзина'}</h1><a href="#home">Продолжить выбор →</a></div>${a.length?`<div class="split"><div class="panel">${table(['Концерт','Место','Цена','Статус',''],a.map(t=>ticketRow(t,`<span class="timer" data-exp="${E(t.expires_at)}"></span> <button class="secondary" onclick="cancelTicket('${t.id}')">Убрать</button>`)).join(''))}</div><div class="panel stack"><h2>Заказ</h2><div class="line"><span>Билеты · ${a.length}</span><b class="price">${money(sum(a))}</b></div>${checkout?`<div class="warning">Демонстрационная оплата, деньги не списываются.</div><form class="stack" onsubmit="checkoutOrder(event)"><label>Способ оплаты<select name="payment"><option value="demo_card">Банковская карта (демо)</option><option value="demo_sbp">СБП (демо)</option></select></label><button>Подтвердить заказ</button></form>`:'<a class="btn" href="#checkout">Оформить заказ →</a>'}</div></div>`:'<div class="panel empty">Корзина пуста. <a href="#home">Перейти к афише →</a></div>'}`)}
+function cancelTicket(t){if(confirm('Отменить бронь и освободить место?'))op('cancel_ticket',{id:t},'Бронь отменена')}
+function checkoutOrder(e){e.preventDefault();op('checkout',{ids:cart().map(t=>t.id),payment_method:new FormData(e.target).get('payment')},'Заказ оформлен',()=>go('orders'))}
+function refund(o){if(confirm('Оформить демонстрационный возврат всего заказа?'))op('refund',{id:o},'Заказ возвращён')}
+function qrSvg(value){let q=new PulseQR(-1,1);q.addData(value);q.make();let n=q.getModuleCount(),path='';for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))path+=`M${c+4} ${r+4}h1v1h-1z`;return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+8} ${n+8}" width="180" height="180" role="img" aria-label="QR-код билета"><rect width="100%" height="100%" fill="white"/><path d="${path}" fill="black"/></svg>`}
+function download(name,contents,type){let url=URL.createObjectURL(new Blob([contents],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+function ticket(tid){let t=mine().find(t=>t.id===tid&&t.status==='sold');if(!t)return show('Билет недоступен',true);let c=concert(t.concert_id);download('pulse-ticket-'+tid.slice(0,8)+'.html',`<!doctype html><html lang="ru"><meta charset="utf-8"><title>Билет ПУЛЬС</title><style>body{font:18px system-ui;max-width:560px;margin:40px auto;padding:24px}small{overflow-wrap:anywhere}button{padding:10px}</style><h1>ПУЛЬС. / Билет</h1><h2>${E(c?.artist)}</h2><p>${E(c?.venue)} · ${E(dt(c?.date_time))} МСК</p><p>Место ${t.seat_number} · ${money(t.price)}</p><p>Покупатель: ${E(me().full_name)}</p>${qrSvg(t.qr_code)}<p><small>${E(t.qr_code)}</small></p><p>Учебный билет. Не действует на реальных концертах.</p><button onclick="window.print()">Печать / PDF</button></html>`,'text/html;charset=utf-8')}
+function profile(){if(!requireUser())return;let orders=S.orders.filter(o=>o.user_id===me().id),ts=mine();view(`<div class="sectionhead"><h1>Личный кабинет</h1><button class="secondary" onclick="signOut()">Выйти</button></div><div class="tabs"><a class="btn secondary" href="#profile">Профиль</a><a class="btn secondary" href="#orders">Заказы (${orders.length})</a><a class="btn secondary" href="#tickets">Билеты (${ts.filter(t=>t.status==='sold').length})</a>${admin()?'<a class="btn" href="#admin">Админ-панель</a>':''}</div>${page==='profile'?`<div class="panel form stack"><h3>Ваши данные</h3><p>${E(me().email)}</p><form class="stack" onsubmit="updateProfile(event)"><label>Имя<input name="full_name" required maxlength="120" value="${E(me().full_name)}"></label><label>Телефон<input name="phone" maxlength="40" value="${E(me().phone)}"></label><button>Сохранить</button></form></div>`:page==='tickets'?`<div class="panel">${table(['Концерт','Место','Цена','Статус','Билет'],ts.filter(t=>t.status==='sold').map(t=>ticketRow(t,`<button onclick="ticket('${t.id}')">Скачать билет</button>`)).join(''))}</div>`:orders.map(o=>`<div class="panel order"><div class="line"><h3>Заказ ${E(o.id.slice(0,8))}</h3>${status(o.status)}</div><p>${E(dt(o.created_at))} МСК · ${money(o.total_amount)}</p>${o.items.map(i=>{let t=ts.find(t=>t.id===i.ticket_id);return t?`<div class="line"><span>${E(concert(t.concert_id)?.artist)} · Место ${t.seat_number}</span>${t.status==='sold'?`<button class="secondary" onclick="ticket('${t.id}')">Билет</button>`:''}</div>`:''}).join('')}${o.status==='paid'?`<button class="secondary" onclick="refund('${o.id}')">Возврат заказа</button><small>Не позднее 24 часов до начала.</small>`:''}</div>`).join('')||'<div class="panel empty">Заказов нет</div>'}`)}
+function updateProfile(e){e.preventDefault();op('profile',Object.fromEntries(new FormData(e.target)),'Профиль сохранён')}
+async function signOut(){try{S=await logout();pendingSeats=null;next='';go('home');show('Вы вышли')}catch(e){show(e.message,true)}}
+const tabs={overview:'Обзор',concerts:'Концерты',hall:'Залы и места',bookings:'Бронирования',orders:'Заказы',users:'Пользователи',audit:'Журнал действий',verify:'Проверка билета'};
+function adminTab(t){tab=t;editId='';if(location.hash!=='#admin')go('admin');else renderAdmin()}
+function renderAdmin(){if(!admin()){next='admin';return go('adminlogin')}view(`<div class="sectionhead"><div class="stack"><div class="eyebrow">Панель управления</div><h1>Администрирование</h1></div><button class="secondary" onclick="refreshAdmin()">Обновить данные</button></div><div class="tabs">${Object.entries(tabs).map(([k,v])=>`<button class="${tab===k?'':'secondary'}" onclick="adminTab('${k}')">${v}${k==='bookings'?' ('+S.tickets.filter(t=>t.status==='reserved').length+')':''}</button>`).join('')}</div><div id="adminbody"></div>`);if(tab==='overview')overview();if(tab==='concerts')adminConcerts();if(tab==='hall')hall();if(tab==='bookings')bookings();if(tab==='orders')adminOrders();if(tab==='users')adminUsers();if(tab==='audit')audit();if(tab==='verify')verifyPanel()}
+async function refreshAdmin(){try{S=await snapshot();renderAdmin();show('Данные обновлены')}catch(e){show(e.message,true)}}
+function overview(){let paid=S.orders.filter(o=>o.status==='paid'),rev=paid.reduce((n,o)=>n+o.total_amount,0),sold=S.tickets.filter(t=>t.status==='sold'),reserved=S.tickets.filter(t=>t.status==='reserved');$('adminbody').innerHTML=`<div class="stats">${[['Выручка (демо)',money(rev)],['Продано билетов',sold.length],['Активные брони',reserved.length],['Пользователи',S.users.length]].map(([l,v])=>`<div class="stat"><small>${l}</small><strong>${v}</strong></div>`).join('')}</div><div class="panel stack"><h3>Продажи по концертам</h3>${S.concerts.map(c=>{let r=sum(sold.filter(t=>t.concert_id===c.id));return `<div class="line"><span>${E(c.artist)}</span><b>${money(r)}</b></div><div class="bar" style="width:${rev?100*r/rev:0}%"></div>`}).join('')}<button class="secondary" onclick="exportOrders()">Выгрузить заказы CSV</button></div>`}
+function adminConcerts(){let c=concert(editId),form=editId!=='';if(form){let v=c||duplicateDraft||{artist:'',title:'',city:'Москва',venue:'',genre:'Поп',description:'',date_time:'',base_price:2500,total_seats:60,discount:0,poster_url:'',published:true};$('adminbody').innerHTML=`<div class="panel stack"><div class="line"><h2>${c?'Редактирование':'Новый концерт'}</h2><button class="secondary" onclick="editConcert('')">Назад</button></div><form class="formgrid" id="eventEditor" oninput="previewEvent()" onsubmit="saveConcert(event)">${[['artist','Артист',100],['title','Название',160],['city','Город',100],['venue','Площадка',120],['genre','Жанр',80]].map(([k,l,m])=>`<label>${l}<input name="${k}" value="${E(v[k])}" required maxlength="${m}"></label>`).join('')}<label>Дата и время (МСК)<input type="datetime-local" name="date_time" required value="${E(dateInput(v.date_time))}"></label><label>Базовая цена, ₽<input type="number" name="base_price" min="1" max="1000000" required value="${v.base_price}"></label><label>Скидка, %<input type="number" name="discount" min="0" max="90" required value="${v.discount}"></label><label>Мест (кратно 10)<input type="number" name="total_seats" min="10" max="300" step="10" required value="${v.total_seats}"></label><label>Публикация<select name="published"><option value="true" ${v.published?'selected':''}>Опубликован</option><option value="false" ${!v.published?'selected':''}>Скрыт</option></select></label><label class="wide">Описание<textarea name="description" maxlength="2000">${E(v.description)}</textarea></label><label class="wide">Ссылка на афишу HTTPS<input id="posterUrl" placeholder="https://..." value="${E((v.poster_url||'').startsWith('data:')?'':v.poster_url)}" oninput="changePoster(this.value)"></label><label class="wide">Или фото с компьютера (до ${CLOUD?'2 МБ':'500 КБ'})<input type="file" accept="image/png,image/jpeg,image/webp" onchange="loadPoster(this)"></label><input id="posterValue" type="hidden" value="${E(v.poster_url)}"><div class="wide line"><img id="posterPreview" class="preview" alt="Предпросмотр афиши" ${v.poster_url?`src="${E(v.poster_url)}"`:'hidden'}><button type="button" class="secondary" onclick="changePoster(\'\');$(\'posterUrl\').value=\'\'">Убрать афишу</button></div><div class="wide editor-preview"><div><h3>Предпросмотр карточки</h3><p class="muted">Так событие будет выглядеть в афише.</p></div><div id="liveCard"></div></div><p class="wide muted">Цена существующих броней не меняется. Изменения вступят в силу после сохранения.</p><button class="wide">Сохранить концерт</button></form></div>`;previewEvent();return} $('adminbody').innerHTML=`<div class="sectionhead"><h2>Каталог событий</h2><button onclick="editConcert('new')">+ Новый концерт</button></div><div class="filters"><input id="adminSearch" placeholder="Поиск по артисту, городу, площадке" aria-label="Поиск событий" oninput="drawAdminEvents()"><select id="adminPublished" aria-label="Статус публикации" onchange="drawAdminEvents()"><option value="">Все события</option><option value="true">Опубликованные</option><option value="false">Скрытые</option></select></div><div id="adminEvents" class="grid admin-events"></div>`;drawAdminEvents()}
+function drawAdminEvents(){let q=$('adminSearch').value.toLowerCase(),pub=$('adminPublished').value;let list=S.concerts.filter(c=>[c.artist,c.title,c.city,c.venue].join(' ').toLowerCase().includes(q)&&(!pub||String(c.published)===pub));$('adminEvents').innerHTML=list.map(c=>`<article class="card"><div class="poster" style="${visual(c)}"><span class="genre">${c.published?'Опубликован':'Скрыт'}</span><span class="artist">${E(c.artist)}</span></div><div class="content stack"><h3>${E(c.title)}</h3><p>${E(c.city)} · ${E(c.venue)}</p><small>${E(dt(c.date_time))}</small><div class="line"><b>${money(c.base_price)} · ${c.discount}%</b><span>${c.total_seats} мест</span></div><button class="secondary" onclick="editConcert(this.dataset.id)" data-id="${E(c.id)}">Редактировать</button><button class="secondary" onclick="duplicateEvent(this.dataset.id)" data-id="${E(c.id)}">Дублировать</button>${c.published?`<button class="danger" onclick="archiveConcert(this.dataset.id)" data-id="${E(c.id)}">Скрыть</button>`:`<button class="secondary" onclick="editConcert(this.dataset.id)" data-id="${E(c.id)}">Настроить публикацию</button>`}</div></article>`).join('')||'<div class="empty">Событий не найдено</div>'}
+function previewEvent(){let f=$('eventEditor');if(!f)return;let v=Object.fromEntries(new FormData(f));let c={...v,id:editId,artist:v.artist||'Исполнитель',title:v.title||'Название события',venue:v.venue||'Площадка',city:v.city||'Город',genre:v.genre||'Жанр',date_time:Number.isFinite(Date.parse(v.date_time+':00+03:00'))?new Date(v.date_time+':00+03:00').toISOString():new Date().toISOString(),base_price:Number(v.base_price)||0,discount:Number(v.discount)||0,total_seats:Number(v.total_seats)||60,poster_url:$('posterValue').value};$('liveCard').innerHTML=`<article class="card"><div class="poster" style="${visual(c)}"><span class="genre">${E(c.genre)}</span><span class="poster-date">${E(day(c.date_time))}</span><span class="artist">${E(c.artist)}</span></div><div class="content"><h3>${E(c.title)}</h3><p>${E(c.city)} · ${E(c.venue)}</p><b>от ${money(price(c,c.total_seats))}</b></div></article>`}
+
+let duplicateDraft=null;
+function duplicateEvent(x){if(!admin())return;let c=concert(x);if(!c)return;duplicateDraft={...c,title:c.title.slice(0,152)+' (копия)',published:false};editConcert('new',true)}
+function editConcert(x,keep=false){if(!admin())return;if(!keep)duplicateDraft=null;tab='concerts';editId=x; if(location.hash!=='#admin')history.replaceState(null,'','#admin');page='admin';id='';adminConcerts()}
+function changePoster(v){v=v.trim();$('posterValue').value=v;let p=$('posterPreview');p.hidden=!/^(https:\/\/|data:image\/(png|jpeg|webp);base64,)/i.test(v);if(!p.hidden)p.src=v;else p.removeAttribute('src');previewEvent()}
+async function loadPoster(el){let f=el.files[0];if(!f)return;if(f.size>(CLOUD?2097152:512000)||!['image/png','image/jpeg','image/webp'].includes(f.type))return show('Недопустимый формат или размер фото',true);if(CLOUD){if(busy)return;busy=true;try{let path=uuid()+'.'+({'image/png':'png','image/jpeg':'jpg','image/webp':'webp'}[f.type]);let {error}=await client.storage.from('pulse-posters').upload(path,f,{contentType:f.type,upsert:false});if(error)throw error;let {data}=client.storage.from('pulse-posters').getPublicUrl(path);if($('posterValue')&&el.isConnected){changePoster(data.publicUrl);$('posterUrl').value=data.publicUrl;show('Афиша загружена; сохраните концерт')}}catch(e){show(e.message,true)}finally{busy=false}}else{let r=new FileReader();r.onload=()=>{if(!$('posterValue')||!el.isConnected)return;changePoster(r.result);$('posterUrl').value=''};r.readAsDataURL(f)}}
+function saveConcert(e){e.preventDefault();let p=Object.fromEntries(new FormData(e.target));p.id=editId==='new'?'':editId;let date=new Date(p.date_time+':00+03:00');if(!Number.isFinite(date.getTime()))return show('Проверьте дату и время',true);p.date_time=date.toISOString();for(let k of ['base_price','discount','total_seats'])p[k]=Number(p[k]);p.published=p.published==='true';p.poster_url=$('posterValue').value;if(p.poster_url&&!/^(https:\/\/|data:image\/(png|jpeg|webp);base64,)/i.test(p.poster_url))return show('Некорректная ссылка',true);op('save_concert',p,'Концерт сохранён',()=>{editId='';duplicateDraft=null;id='';history.replaceState(null,'','#admin')})}
+function archiveConcert(i){if(confirm('Скрыть концерт из афиши? История сохранится.'))op('archive',{id:i},'Концерт скрыт')}
+function hall(){let c=concert(hallId)||S.concerts[0];if(!c){$('adminbody').innerHTML='<p>Нет концертов</p>';return}hallId=c.id;$('adminbody').innerHTML=`<div class="panel stack"><h2>Управление залом</h2><label>Концерт<select onchange="hallId=this.value;hall()">${S.concerts.map(x=>`<option value="${x.id}" ${x.id===hallId?'selected':''}>${E(x.artist)} · ${E(x.city)}</option>`).join('')}</select></label><p>Нажмите свободное место, чтобы закрыть его для продажи. Повторное нажатие открывает место.</p>${seatMap(c,true)}</div>`}
+function blockSeat(s){op('block_seat',{concert_id:hallId,seat_number:s},'Схема зала обновлена')}
+function bookingRows(){return S.tickets.filter(t=>(!booking.status||t.status===booking.status)&&(!booking.concert||t.concert_id===booking.concert)&&[person(t.user_id)?.full_name,person(t.user_id)?.email,concert(t.concert_id)?.artist,t.seat_number].join(' ').toLowerCase().includes(booking.q.toLowerCase())).sort((a,b)=>Date.parse(b.created_at)-Date.parse(a.created_at))}
+function bookings(){ $('adminbody').innerHTML=`<div class="sectionhead"><h2>Журнал бронирований</h2><button class="secondary" onclick="exportBookings()">CSV</button></div><div class="filters" style="grid-template-columns:2fr 1fr 1fr"><input id="bookq" aria-label="Поиск брони" placeholder="Имя, email, артист, место" value="${E(booking.q)}" oninput="booking.q=this.value;drawBookings()"><select aria-label="Статус" onchange="booking.status=this.value;drawBookings()"><option value="">Все статусы</option>${Object.entries(statuses).filter(([k])=>k!=='paid').map(([k,v])=>`<option value="${k}" ${k===booking.status?'selected':''}>${v}</option>`).join('')}</select><select aria-label="Концерт" onchange="booking.concert=this.value;drawBookings()"><option value="">Все концерты</option>${S.concerts.map(c=>`<option value="${c.id}" ${c.id===booking.concert?'selected':''}>${E(c.artist)}</option>`).join('')}</select></div><div class="panel" id="booktable"></div>`;drawBookings()}
+function drawBookings(){let rows=bookingRows();$('booktable').innerHTML=table(['Покупатель','Концерт / место','Цена','Создана (МСК)','До (МСК)','Статус','Действия'],rows.map(t=>`<tr><td>${E(person(t.user_id)?.full_name)}<br><small>${E(person(t.user_id)?.email)} · ${E(person(t.user_id)?.phone)}</small></td><td>${E(concert(t.concert_id)?.artist)} / ${t.seat_number}</td><td>${money(t.price)}</td><td>${E(dt(t.created_at))}</td><td>${E(dt(t.expires_at))}${t.status==='reserved'?`<br><span class="timer" data-exp="${E(t.expires_at)}"></span>`:''}</td><td>${status(t.status)}</td><td>${t.status==='reserved'?`<button class="secondary" onclick="op('extend',{id:'${t.id}'},'Бронь продлена')">+15 мин</button> <button class="danger" onclick="cancelTicket('${t.id}')">Отменить</button>`:t.status==='sold'&&S.orders.find(o=>o.items.some(i=>i.ticket_id===t.id))?`<button class="secondary" onclick="refund('${S.orders.find(o=>o.items.some(i=>i.ticket_id===t.id)).id}')">Возврат заказа</button>`:'—'}</td></tr>`).join(''));tick()}
+function adminOrders(){ $('adminbody').innerHTML=`<div class="sectionhead"><h2>Все заказы</h2><button class="secondary" onclick="exportOrders()">CSV</button></div><div class="panel">${table(['Заказ','Покупатель','Дата (МСК)','Сумма','Билеты','Статус','Действия'],S.orders.map(o=>`<tr><td>${E(o.id.slice(0,8))}</td><td>${E(person(o.user_id)?.full_name)}<br><small>${E(person(o.user_id)?.email)}</small></td><td>${E(dt(o.created_at))}</td><td>${money(o.total_amount)}</td><td>${o.items.length}</td><td>${status(o.status)}</td><td>${o.status==='paid'?`<button class="danger" onclick="refund('${o.id}')">Возврат</button>`:'—'}</td></tr>`).join(''))}</div>`}
+function adminUsers(){ $('adminbody').innerHTML=`<div class="panel">${table(['Имя','Email','Телефон','Роль','Статус','Регистрация','Действия'],S.users.map(u=>`<tr><td>${E(u.full_name)}</td><td>${E(u.email)}</td><td>${E(u.phone)}</td><td>${E(u.role)}</td><td>${u.blocked?'Заблокирован':'Активен'}</td><td>${E(dt(u.created_at))}</td><td>${u.id===me().id?'Ваш аккаунт':`<button class="secondary" onclick="manageUser('${u.id}','blocked')">${u.blocked?'Разблокировать':'Блокировать'}</button> <button class="secondary" onclick="manageUser('${u.id}','role')">Сменить роль</button>`}</td></tr>`).join(''))}</div>`}
+function manageUser(i,field){if(confirm(field==='role'?'Изменить роль пользователя?':'Изменить статус пользователя?'))op('user',{id:i,field},'Пользователь обновлён')}
+function verifyPanel(){ $('adminbody').innerHTML=`<div class="panel stack"><h2>Проверка электронного билета</h2><p>Введите код из QR или текстовый идентификатор билета. Проверка не отмечает билет использованным.</p><form class="stack" onsubmit="verifyTicket(event)"><label>Код билета<input id="verifyCode" required maxlength="100" placeholder="UUID билета"></label><button>Проверить билет</button></form><div id="verifyResult" role="status"></div></div>`}
+async function verifyTicket(e){e.preventDefault();if(!admin()||busy)return;let code=$('verifyCode').value.trim().toLowerCase();busy=true;try{S=await snapshot();if(!admin())return render();if(!$('verifyResult'))return;let t=S.tickets.find(t=>t.qr_code.toLowerCase()===code);$('verifyResult').innerHTML=t?`<div class="panel stack"><h3>${t.status==='sold'?'Билет действителен по статусу':'Билет не оплачен или отменён'}</h3>${status(t.status)}<p>${E(concert(t.concert_id)?.artist)} · Место ${t.seat_number}</p><p>${E(person(t.user_id)?.full_name)} · ${E(dt(concert(t.concert_id)?.date_time))}</p></div>`:'<p class="warning">Билет не найден</p>'}catch(e){show(e.message,true)}finally{busy=false}}
+function audit(){ $('adminbody').innerHTML=`<div class="panel">${table(['Дата (МСК)','Кто','Действие'],S.audit.map(a=>`<tr><td>${E(dt(a.created_at))}</td><td>${E(person(a.actor)?.email||a.actor)}</td><td>${E(a.action)}</td></tr>`).join(''))}</div>`}
+function csv(rows,name){if(!admin())return;let text=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/^[\s]*[=+@-]/,"'$&").replace(/"/g,'""')+'"').join(';')).join('\n');download(name,'\ufeff'+text,'text/csv;charset=utf-8')}
+function exportBookings(){csv([['Имя','Email','Телефон','Концерт','Место','Цена','Создана','До','Статус'],...bookingRows().map(t=>[person(t.user_id)?.full_name,person(t.user_id)?.email,person(t.user_id)?.phone,concert(t.concert_id)?.artist,t.seat_number,t.price,dt(t.created_at),dt(t.expires_at),statuses[t.status]])],'bookings.csv')}
+function exportOrders(){csv([['Заказ','Email','Дата','Сумма','Статус'],...S.orders.map(o=>[o.id,person(o.user_id)?.email,dt(o.created_at),o.total_amount,statuses[o.status]])],'orders.csv')}
+function render(){sync();if(page==='home'||page==='catalog')return catalog();if(page==='concert')return detail();if(['login','register','adminlogin'].includes(page))return authPage();if(page==='cart'||page==='checkout')return cartView(page==='checkout');if(['profile','tickets','orders'].includes(page))return profile();if(page==='admin')return renderAdmin();view('<div class="panel stack"><h1>О проекте</h1><p>ПУЛЬС — учебная билетная платформа. Афиша, бронирования и платежи демонстрационные.</p><p>Контакты: support@example.com</p><a href="#home">К афише →</a></div>')}
+function tick(){for(let e of document.querySelectorAll('[data-exp]')){let s=Math.max(0,Math.ceil((Date.parse(e.dataset.exp)-Date.now())/1000));e.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`}}
+async function refresh(){if(busy||['login','register','adminlogin'].includes(page))return;busy=true;try{let old=JSON.stringify(S);S=await snapshot();if(old!==JSON.stringify(S)){if(page==='profile'&&me()){sync();return}if(page==='admin'&&tab==='concerts'&&editId&&admin()){sync();return}if(page==='admin'&&tab==='verify'&&admin()){sync();return}if(page==='admin'&&tab==='bookings'){sync();if(admin()){drawBookings();let b=document.querySelector('[onclick="adminTab(\'bookings\')"]');if(b)b.textContent='Бронирования ('+S.tickets.filter(t=>t.status==='reserved').length+')'}else render()}else render()}}catch(e){/* next poll retries; manual actions surface errors */}finally{busy=false}}
+window.addEventListener('hashchange',route);window.addEventListener('storage',e=>{if(e.key===KEY)refresh()});setInterval(tick,1000);setInterval(refresh,10000);
+(async()=>{try{await initData();S=await snapshot();route()}catch(e){view(`<div class="panel stack"><h2>Не удалось запустить сайт</h2><p>${E(e.message)}</p><p>Проверьте config.js и выполните SQL из инструкции.</p><button onclick="location.reload()">Повторить</button></div>`)}})();
+</script></body></html>

@@ -1,0 +1,2 @@
+BLOCKED/FAIL http://127.0.0.1:40617/index.html: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:40617/index.html
+BLOCKED/FAIL file:///mnt/data/Pulse_9_final.html: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/Pulse_9_final.html
